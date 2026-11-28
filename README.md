@@ -15,6 +15,25 @@ This project collects India job postings from **Accenture**, **Wipro**, **Infosy
 | `output/india_jobs_all.db` | Unified SQLite database with `jobs` and `meta` tables |
 | `output/infosys_diagnostics/` | Infosys request logs and page captures when diagnostics are needed |
 
+## Processing Workflow
+
+```mermaid
+flowchart TD
+  A[config.json and CLI options] --> B[Resolve posting-date window and role rules]
+  B --> C[Repair and synchronize existing CSV and SQLite stores]
+  C --> R{Repair only?}
+  R -- Yes --> S[Exit after store synchronization]
+  R -- No --> D[Load known Job_URL values]
+  D --> E[Run each enabled company scraper]
+  E --> F[Skip known URLs and filter by country, date, and role]
+  F --> G[Normalize IDs, descriptions, experience, and locations]
+  G --> H[Insert unique Job_URL rows into SQLite]
+  H --> I[Append new rows to the unified CSV]
+  I --> J[Streamlit dashboard reads SQLite or CSV]
+```
+
+At startup, `jobs_scraper.py` repairs the primary stores and merges a legacy Infosys store if one exists. It then collects postings from enabled sources, normalizes each record to the shared schema, and saves only unseen job URLs. The four source collectors are Accenture, Wipro, Infosys, and Zoho.
+
 ---
 
 ## Prerequisites & Installation
@@ -122,6 +141,23 @@ streamlit run app.py
 ```
 
 The sidebar includes controls to run `jobs_scraper.py` or repair and synchronize the CSV and SQLite stores.
+
+### Dashboard Image
+
+![Job Market Analytics dashboard](docs/dashboard.png)
+
+The screenshot is an example view; counts and charts update from the currently selected database and filters.
+
+### Dashboard Features
+
+- **Date window:** Select independent `From` and `To` dates with the calendar controls. The range is inclusive; set both dates to the same day to view one day.
+- **Sidebar filters:** Search job titles, companies, locations, and descriptions by keyword; narrow by country. Toggle deduplication by `Job_URL`.
+- **Main filters:** Combine company, role family, experience band, and location selections with the date window and sidebar filters.
+- **Market Overview:** Review posting trends, hiring locations, company counts, role families, experience bands, and states. Click supported chart marks to apply filters; clicking a posting date sets a one-day window.
+- **Job Listings Explorer:** Search, sort, inspect a full job description, open the career URL, and export the filtered rows as CSV.
+- **Skills & JD Intelligence:** Compare tracked skill mentions, find matching descriptions, switch between any/all selected skills, and view company-skill co-occurrence.
+- **Company & Data Health:** Compare companies and inspect column completeness for the current filtered result.
+- **Scraper controls:** Run a configured scrape or use **Sync DB** to repair and synchronize existing stores without scraping.
 
 ---
 
