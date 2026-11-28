@@ -1,0 +1,37 @@
+{
+  "date_filter": {
+    "last_n_days": 7,
+    "start_date": "",
+    "end_date": ""
+  },
+  "roles": [
+    "Cloud Engineer",
+    "Software Engineer",
+    "Data Analyst",
+    "Data Engineer",
+    "AI Engineer",
+    "Business Analyst"
+  ],
+  "save_all_roles": false,
+  "country": "India",
+  "include_undated_jobs": false,
+  "companies": {
+    "accenture": true,
+    "wipro": true,
+    "infosys": true,
+      "zoho": true
+  },
+  "limits": {
+    "accenture_page_size": 500,
+    "max_wipro_pages": 5,
+    "max_infosys_pages": 5,
+    "headless": true,
+    "infosys_headless": false
+  },
+  "output": {
+    "dir": "output",
+    "csv_file": "india_jobs_all.csv",
+    "db_file": "india_jobs_all.db",
+    "infosys_diagnostics_dir": "output/infosys_diagnostics"
+  }
+}

@@ -1,0 +1,458 @@
+2026-11-28 11:35:19,871 | INFO    | ================================================================
+2026-11-28 11:35:19,872 | INFO    | Posting window : 2026-11-21 -> 2026-11-28 (IST, inclusive)
+2026-11-28 11:35:19,872 | INFO    | Roles          : Cloud Engineer, Software Engineer, Data Analyst, Data Engineer, AI Engineer, Business Analyst
+2026-11-28 11:35:19,872 | INFO    | Companies      : accenture, wipro, infosys, zoho, ibm
+2026-11-28 11:35:19,873 | INFO    | ================================================================
+2026-11-28 11:35:20,572 | INFO    | Imported 4884 legacy rows from C:\Users\acer\Documents\data analyst tasks\Project\output\india_jobs_all.csv
+2026-11-28 11:35:21,032 | INFO    | Imported 4884 legacy rows from C:\Users\acer\Documents\data analyst tasks\Project\output\india_jobs_all.db
+2026-11-28 11:35:26,539 | INFO    | Existing data  : 9768 rows read -> 4595 kept (outside window 578, undated 0, duplicates 4595)
+2026-11-28 11:35:29,114 | INFO    | [Accenture] Opening careers page...
+2026-11-28 11:35:34,667 | INFO    | [Accenture] Fetching newest India listings...
+2026-11-28 11:35:38,003 | INFO    |   Retrieved results 1-500
+2026-11-28 11:35:42,028 | INFO    |   Retrieved results 501-1000
+2026-11-28 11:35:45,114 | INFO    |   Retrieved results 1001-1500
+2026-11-28 11:35:50,216 | INFO    |   Retrieved results 1501-2000
+2026-11-28 11:35:53,658 | INFO    |   Retrieved results 2001-2500
+2026-11-28 11:35:58,639 | INFO    |   Retrieved results 2501-3000
+2026-11-28 11:36:01,881 | INFO    |   Retrieved results 3001-3500
+2026-11-28 11:36:05,016 | INFO    |   Retrieved results 3501-4000
+2026-11-28 11:36:08,854 | INFO    |   Retrieved results 4001-4500
+2026-11-28 11:36:13,554 | INFO    |   Retrieved results 4501-5000
+2026-11-28 11:36:17,437 | INFO    |   Retrieved results 5001-5500
+2026-11-28 11:36:21,142 | INFO    |   Retrieved results 5501-6000
+2026-11-28 11:36:24,652 | INFO    |   Retrieved results 6001-6500
+2026-11-28 11:36:28,131 | INFO    |   Retrieved results 6501-7000
+2026-11-28 11:36:32,058 | INFO    |   Retrieved results 7001-7500
+2026-11-28 11:36:36,273 | INFO    |   Retrieved results 7501-8000
+2026-11-28 11:36:39,210 | INFO    |   Retrieved results 8001-8500
+2026-11-28 11:36:42,126 | INFO    |   Retrieved results 8501-9000
+2026-11-28 11:36:45,938 | INFO    |   Retrieved results 9001-9500
+2026-11-28 11:36:49,315 | INFO    |   Retrieved results 9501-10000
+2026-11-28 11:36:49,350 | INFO    | [Accenture] Searching for: Cloud Engineer
+2026-11-28 11:36:52,601 | INFO    | [Accenture] Searching for: Software Engineer
+2026-11-28 11:36:57,296 | INFO    | [Accenture] Searching for: Data Analyst
+2026-11-28 11:37:01,323 | INFO    | [Accenture] Searching for: Data Engineer
+2026-11-28 11:37:05,174 | INFO    | [Accenture] Searching for: AI Engineer
+2026-11-28 11:37:08,266 | INFO    | [Accenture] Searching for: Business Analyst
+2026-11-28 11:37:12,916 | INFO    | [Accenture] new jobs scraped: 458
+2026-11-28 11:37:13,235 | INFO    | [Wipro] Searching: Cloud Engineer | Page 1
+2026-11-28 11:37:23,909 | INFO    |   Links collected so far: 10
+2026-11-28 11:37:23,909 | INFO    | [Wipro] Searching: Cloud Engineer | Page 2
+2026-11-28 11:37:26,093 | INFO    |   Links collected so far: 20
+2026-11-28 11:37:26,094 | INFO    | [Wipro] Searching: Cloud Engineer | Page 3
+2026-11-28 11:37:28,287 | INFO    |   Links collected so far: 30
+2026-11-28 11:37:28,287 | INFO    | [Wipro] Searching: Cloud Engineer | Page 4
+2026-11-28 11:37:30,524 | INFO    |   Links collected so far: 40
+2026-11-28 11:37:30,524 | INFO    | [Wipro] Searching: Cloud Engineer | Page 5
+2026-11-28 11:37:32,771 | INFO    |   Links collected so far: 50
+2026-11-28 11:37:33,041 | INFO    | [Wipro] Searching: Software Engineer | Page 1
+2026-11-28 11:37:47,371 | INFO    |   Links collected so far: 10
+2026-11-28 11:37:47,371 | INFO    | [Wipro] Searching: Software Engineer | Page 2
+2026-11-28 11:37:49,393 | INFO    |   Links collected so far: 20
+2026-11-28 11:37:49,394 | INFO    | [Wipro] Searching: Software Engineer | Page 3
+2026-11-28 11:37:51,409 | INFO    |   Links collected so far: 30
+2026-11-28 11:37:51,409 | INFO    | [Wipro] Searching: Software Engineer | Page 4
+2026-11-28 11:37:53,695 | INFO    |   Links collected so far: 40
+2026-11-28 11:37:53,696 | INFO    | [Wipro] Searching: Software Engineer | Page 5
+2026-11-28 11:37:55,701 | INFO    |   Links collected so far: 49
+2026-11-28 11:37:55,967 | INFO    | [Wipro] Searching: Data Analyst | Page 1
+2026-11-28 11:38:04,704 | INFO    |   Links collected so far: 10
+2026-11-28 11:38:04,705 | INFO    | [Wipro] Searching: Data Analyst | Page 2
+2026-11-28 11:38:06,893 | INFO    |   Links collected so far: 20
+2026-11-28 11:38:06,893 | INFO    | [Wipro] Searching: Data Analyst | Page 3
+2026-11-28 11:38:09,208 | INFO    |   Links collected so far: 30
+2026-11-28 11:38:09,209 | INFO    | [Wipro] Searching: Data Analyst | Page 4
+2026-11-28 11:38:11,325 | INFO    |   Links collected so far: 40
+2026-11-28 11:38:11,325 | INFO    | [Wipro] Searching: Data Analyst | Page 5
+2026-11-28 11:38:13,382 | INFO    |   Links collected so far: 50
+2026-11-28 11:38:13,647 | INFO    | [Wipro] Searching: Data Engineer | Page 1
+2026-11-28 11:38:22,114 | INFO    |   Links collected so far: 10
+2026-11-28 11:38:22,115 | INFO    | [Wipro] Searching: Data Engineer | Page 2
+2026-11-28 11:38:24,416 | INFO    |   Links collected so far: 20
+2026-11-28 11:38:24,417 | INFO    | [Wipro] Searching: Data Engineer | Page 3
+2026-11-28 11:38:27,080 | INFO    |   Links collected so far: 30
+2026-11-28 11:38:27,080 | INFO    | [Wipro] Searching: Data Engineer | Page 4
+2026-11-28 11:38:29,037 | INFO    |   Links collected so far: 40
+2026-11-28 11:38:29,037 | INFO    | [Wipro] Searching: Data Engineer | Page 5
+2026-11-28 11:38:31,127 | INFO    |   Links collected so far: 49
+2026-11-28 11:38:31,396 | INFO    | [Wipro] Searching: AI Engineer | Page 1
+2026-11-28 11:38:39,997 | INFO    |   Links collected so far: 10
+2026-11-28 11:38:39,997 | INFO    | [Wipro] Searching: AI Engineer | Page 2
+2026-11-28 11:38:42,381 | INFO    |   Links collected so far: 20
+2026-11-28 11:38:42,382 | INFO    | [Wipro] Searching: AI Engineer | Page 3
+2026-11-28 11:38:44,921 | INFO    |   Links collected so far: 30
+2026-11-28 11:38:44,922 | INFO    | [Wipro] Searching: AI Engineer | Page 4
+2026-11-28 11:38:47,458 | INFO    |   Links collected so far: 40
+2026-11-28 11:38:47,458 | INFO    | [Wipro] Searching: AI Engineer | Page 5
+2026-11-28 11:38:49,958 | INFO    |   Links collected so far: 50
+2026-11-28 11:38:50,231 | INFO    | [Wipro] Searching: Business Analyst | Page 1
+2026-11-28 11:39:01,196 | INFO    |   Links collected so far: 10
+2026-11-28 11:39:01,197 | INFO    | [Wipro] Searching: Business Analyst | Page 2
+2026-11-28 11:39:03,228 | INFO    |   Links collected so far: 20
+2026-11-28 11:39:03,228 | INFO    | [Wipro] Searching: Business Analyst | Page 3
+2026-11-28 11:39:05,234 | INFO    |   Links collected so far: 28
+2026-11-28 11:39:05,235 | INFO    | [Wipro] Searching: Business Analyst | Page 4
+2026-11-28 11:39:07,625 | INFO    |   Links collected so far: 38
+2026-11-28 11:39:07,625 | INFO    | [Wipro] Searching: Business Analyst | Page 5
+2026-11-28 11:39:09,608 | INFO    |   Links collected so far: 48
+2026-11-28 11:39:09,622 | INFO    | [Wipro] 255 links found, 28 already stored, 227 to inspect.
+2026-11-28 11:39:09,930 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Advisory-Partner/217704-en_US
+2026-11-28 11:39:17,907 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Architect-RPA-Exit/198451-en_US
+2026-11-28 11:39:21,919 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Architect/206273-en_US
+2026-11-28 11:39:25,796 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Architect/216178-en_US
+2026-11-28 11:39:29,916 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-ENGINEER-L1/137582-en_US
+2026-11-28 11:39:33,786 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-ENGINEER-L1/197509-en_US
+2026-11-28 11:39:37,558 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-ENGINEER-L1/217887-en_US
+2026-11-28 11:39:41,466 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-LEAD-L1/142816-en_US
+2026-11-28 11:39:45,509 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-LEAD-L1/160285-en_US
+2026-11-28 11:39:49,451 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-LEAD-L1/218388-en_US
+2026-11-28 11:39:53,135 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Lead-L1/113939-en_US
+2026-11-28 11:39:56,712 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-ML-Engineer/169804-en_US
+2026-11-28 11:40:00,529 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-ML-Engineers/202825-en_US
+2026-11-28 11:40:04,205 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-QE-LEAD-L1/222497-en_US
+2026-11-28 11:40:07,775 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-Quality-Engineering-&amp;-Assurance/187206-en_US
+2026-11-28 11:40:11,379 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AI-SME/211197-en_US
+2026-11-28 11:40:15,042 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AWS-Cloud-Configuration/205104-en_US
+2026-11-28 11:40:18,745 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AWS-Cloud-Management/216471-en_US
+2026-11-28 11:40:22,333 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AWS-Cloud-Security/219352-en_US
+2026-11-28 11:40:25,912 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AWS-Data-Engineer/214661-en_US
+2026-11-28 11:40:29,483 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/AWS-GCP-Engineer/214938-en_US
+2026-11-28 11:40:33,080 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Advanced-AI-Strategic-&amp;-Innovation-Director/209005-en_US
+2026-11-28 11:40:36,864 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst%2C-Real-Estate-Finance-Data-Management%2C-Analytics-&amp;-AI/122653-en_US
+2026-11-28 11:40:40,453 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst-Real-Estate-Finance-Data-Management-&amp;-Analytics/123469-en_US
+2026-11-28 11:40:44,135 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst/139636-en_US
+2026-11-28 11:40:47,785 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst/19047-en_US
+2026-11-28 11:40:51,403 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst/19657-en_US
+2026-11-28 11:40:55,086 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst/216612-en_US
+2026-11-28 11:40:58,888 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Analyst/23385-en_US
+2026-11-28 11:41:02,667 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Collections-Platform/213300-en_US
+2026-11-28 11:41:06,252 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Property-Appraisal-Platform/212754-en_US
+2026-11-28 11:41:09,838 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Associate-Product-Manager-AI-Powered-Reconciliation-Platform/212738-en_US
+2026-11-28 11:41:14,646 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Automation-AI-Project-Manager-with-Immediate-joining/213170-en_US
+2026-11-28 11:41:18,960 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Azure-AI-Consultant/212586-en_US
+2026-11-28 11:41:23,359 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Azure-Data-Engineer-Lead/201816-en_US
+2026-11-28 11:41:27,038 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Azure-Open-AI/211695-en_US
+2026-11-28 11:41:30,625 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Azure-WAF-Cloud-SECURITY-ARCHITECT-L1/141518-en_US
+2026-11-28 11:41:34,309 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L2/217524-en_US
+2026-11-28 11:41:37,918 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L2/217553-en_US
+2026-11-28 11:41:41,814 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/186643-en_US
+2026-11-28 11:41:45,574 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/201852-en_US
+2026-11-28 11:41:49,270 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/202711-en_US
+2026-11-28 11:41:52,933 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/202925-en_US
+2026-11-28 11:41:56,534 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/203942-en_US
+2026-11-28 11:42:00,216 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/204179-en_US
+2026-11-28 11:42:03,898 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/206013-en_US
+2026-11-28 11:42:08,003 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/208741-en_US
+2026-11-28 11:42:11,688 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/210194-en_US
+2026-11-28 11:42:15,377 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/214521-en_US
+2026-11-28 11:42:18,955 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/217502-en_US
+2026-11-28 11:42:22,654 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/218352-en_US
+2026-11-28 11:42:26,233 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/219198-en_US
+2026-11-28 11:42:30,021 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/219224-en_US
+2026-11-28 11:42:33,655 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L3/219228-en_US
+2026-11-28 11:42:37,327 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/196134-en_US
+2026-11-28 11:42:41,596 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/197894-en_US
+2026-11-28 11:42:45,496 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/201337-en_US
+2026-11-28 11:42:49,175 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/201340-en_US
+2026-11-28 11:42:52,866 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/211779-en_US
+2026-11-28 11:42:56,648 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/211781-en_US
+2026-11-28 11:43:00,950 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/211782-en_US
+2026-11-28 11:43:04,632 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/211785-en_US
+2026-11-28 11:43:08,431 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/211786-en_US
+2026-11-28 11:43:12,939 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/213393-en_US
+2026-11-28 11:43:16,620 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/217363-en_US
+2026-11-28 11:43:20,300 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/219210-en_US
+2026-11-28 11:43:24,101 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/219215-en_US
+2026-11-28 11:43:27,866 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L4/219217-en_US
+2026-11-28 11:43:31,666 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/190901-en_US
+2026-11-28 11:43:35,262 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/214219-en_US
+2026-11-28 11:43:38,835 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/214222-en_US
+2026-11-28 11:43:42,457 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/216560-en_US
+2026-11-28 11:43:46,171 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/219209-en_US
+2026-11-28 11:43:50,010 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST-L5/221363-en_US
+2026-11-28 11:43:53,611 | INFO    |   Collected: BUSINESS ANALYST L5 | Mumbai Airoli, Maharashtra
+2026-11-28 11:43:53,612 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST/212382-en_US
+2026-11-28 11:43:57,306 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/BUSINESS-ANALYST/217554-en_US
+2026-11-28 11:44:00,962 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Backend-Engineer-Java-%2BGo/200640-en_US
+2026-11-28 11:44:04,540 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Business-Analyst-&amp;-Program-Manager-ETF-Capital-Markets/208806-en_US
+2026-11-28 11:44:08,129 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Business-Analyst-L2/40094-en_US
+2026-11-28 11:44:11,829 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Business-Analyst/169799-en_US
+2026-11-28 11:44:15,510 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Business-Analyst/169801-en_US
+2026-11-28 11:44:19,174 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Business-Analyst/169803-en_US
+2026-11-28 11:44:22,986 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L2/213835-en_US
+2026-11-28 11:44:26,658 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L2/214999-en_US
+2026-11-28 11:44:30,241 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/198739-en_US
+2026-11-28 11:44:33,927 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/198742-en_US
+2026-11-28 11:44:37,721 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/213332-en_US
+2026-11-28 11:44:41,294 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219331-en_US
+2026-11-28 11:44:44,882 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219332-en_US
+2026-11-28 11:44:48,586 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219333-en_US
+2026-11-28 11:44:52,149 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219335-en_US
+2026-11-28 11:44:55,739 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219336-en_US
+2026-11-28 11:44:59,440 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219341-en_US
+2026-11-28 11:45:03,119 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219467-en_US
+2026-11-28 11:45:06,692 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219475-en_US
+2026-11-28 11:45:10,387 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219479-en_US
+2026-11-28 11:45:14,032 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219482-en_US
+2026-11-28 11:45:17,654 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219503-en_US
+2026-11-28 11:45:21,232 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219511-en_US
+2026-11-28 11:45:24,924 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219513-en_US
+2026-11-28 11:45:28,618 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219515-en_US
+2026-11-28 11:45:32,184 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219517-en_US
+2026-11-28 11:45:35,771 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219518-en_US
+2026-11-28 11:45:39,461 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219519-en_US
+2026-11-28 11:45:43,151 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219528-en_US
+2026-11-28 11:45:46,834 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219530-en_US
+2026-11-28 11:45:50,518 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/219746-en_US
+2026-11-28 11:45:54,103 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/220367-en_US
+2026-11-28 11:45:57,790 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CAD-ENGINEER-L3/220369-en_US
+2026-11-28 11:46:01,469 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CTO-Architect-Python-AIML/101996-en_US
+2026-11-28 11:46:05,057 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CTO-Cryptography-Engineering-Lead/192713-en_US
+2026-11-28 11:46:08,752 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/CTO-Lead-of-AIML-Engineer/101636-en_US
+2026-11-28 11:46:12,425 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Cloud-Azure-Admin/220813-en_US
+2026-11-28 11:46:16,118 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Cloud-Azure-EngineerLead/209472-en_US
+2026-11-28 11:46:19,823 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Cloud-Oracle-Infrastructure-Admin/208399-en_US
+2026-11-28 11:46:23,713 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Cloud-Security-Architect/109082-en_US
+2026-11-28 11:46:27,385 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Copilot-Studio-along-with-GenAI-&amp;-AI-Agent-Integration-with-Immediate-joining/213172-en_US
+2026-11-28 11:46:31,141 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L2/216408-en_US
+2026-11-28 11:46:34,756 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L2/216409-en_US
+2026-11-28 11:46:39,782 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L2/216410-en_US
+2026-11-28 11:46:43,571 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L3/212912-en_US
+2026-11-28 11:46:47,551 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L3/214146-en_US
+2026-11-28 11:46:51,866 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4%28CONTRACT%29/209115-en_US
+2026-11-28 11:46:55,954 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/201827-en_US
+2026-11-28 11:46:59,753 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/201830-en_US
+2026-11-28 11:47:04,049 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/211312-en_US
+2026-11-28 11:47:08,039 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/211315-en_US
+2026-11-28 11:47:11,831 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/212317-en_US
+2026-11-28 11:47:15,837 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/212318-en_US
+2026-11-28 11:47:19,516 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/212895-en_US
+2026-11-28 11:47:23,722 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/214987-en_US
+2026-11-28 11:47:27,405 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/215543-en_US
+2026-11-28 11:47:31,185 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/218549-en_US
+2026-11-28 11:47:35,692 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-ANALYST-L4/222290-en_US
+2026-11-28 11:47:39,382 | INFO    |   Collected: DATA ANALYST L4 | Hyderabad, Telangana
+2026-11-28 11:47:39,382 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/213921-en_US
+2026-11-28 11:47:43,078 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/213929-en_US
+2026-11-28 11:47:46,761 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/219426-en_US
+2026-11-28 11:47:50,358 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/219427-en_US
+2026-11-28 11:47:54,162 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/219428-en_US
+2026-11-28 11:47:57,794 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/219429-en_US
+2026-11-28 11:48:01,486 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-L3/219430-en_US
+2026-11-28 11:48:05,085 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/201701-en_US
+2026-11-28 11:48:08,759 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/210197-en_US
+2026-11-28 11:48:12,755 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/213130-en_US
+2026-11-28 11:48:16,353 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/213131-en_US
+2026-11-28 11:48:21,068 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/213986-en_US
+2026-11-28 11:48:26,912 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/218903-en_US
+2026-11-28 11:48:32,825 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L1/221488-en_US
+2026-11-28 11:48:36,725 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD-L2/212125-en_US
+2026-11-28 11:48:40,613 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DATA-SCIENTIST-LEAD/206102-en_US
+2026-11-28 11:48:44,397 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DEVOPS-ENGINEER-L2/220063-en_US
+2026-11-28 11:48:48,194 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DEVOPS-ENGINEER-L3/211789-en_US
+2026-11-28 11:48:52,092 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DEVOPS-ENGINEER-L3/214314-en_US
+2026-11-28 11:48:56,149 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DEVOPS-ENGINEER/193883-en_US
+2026-11-28 11:49:00,065 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DEVOPS-GCP-ENGINEER/177042-en_US
+2026-11-28 11:49:03,959 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-&amp;-Data-Governance-SME/211193-en_US
+2026-11-28 11:49:07,714 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-Analyst/200306-en_US
+2026-11-28 11:49:11,280 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-Centre-Infrastructure-Manager/208090-en_US
+2026-11-28 11:49:15,024 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-Engineer-Databricks/219432-en_US
+2026-11-28 11:49:18,699 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-Product-Owner/202447-en_US
+2026-11-28 11:49:22,501 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Data-Quality-Engineer/212346-en_US
+2026-11-28 11:49:26,183 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/DataBricks-Data-Engineering/211548-en_US
+2026-11-28 11:49:29,877 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Databricks-Data-Engineer-Lead/205519-en_US
+2026-11-28 11:49:33,552 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Databricks-Hadoop-Data-Engineer/216947-en_US
+2026-11-28 11:49:37,143 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/EUC-Engineer-Lead-Engineer/198966-en_US
+2026-11-28 11:49:40,824 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Engineer-GCP-Data-L1/212929-en_US
+2026-11-28 11:49:44,511 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Engineer-GCP-Data-L1/212949-en_US
+2026-11-28 11:49:48,184 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Engineer-GCP-Data-L1/212952-en_US
+2026-11-28 11:49:51,766 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Forward-Deployed-Engineer/200958-en_US
+2026-11-28 11:49:55,562 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-CLOUD-ADMIN/208394-en_US
+2026-11-28 11:49:59,245 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-Cloud-Architect/198452-en_US
+2026-11-28 11:50:02,943 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-Data-Engineer/207434-en_US
+2026-11-28 11:50:07,247 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-Data-Engineer/213997-en_US
+2026-11-28 11:50:10,832 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-Data-Engineer/218566-en_US
+2026-11-28 11:50:14,418 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GCP-Network-Engineer/215272-en_US
+2026-11-28 11:50:18,092 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/GRC-Application-Support-Engineer/217069-en_US
+2026-11-28 11:50:21,896 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Gen-AI-Consultant/213853-en_US
+2026-11-28 11:50:25,585 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Gen-AI-Developer/111234-en_US
+2026-11-28 11:50:29,162 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Gen-AI-Engineer-Lead/198667-en_US
+2026-11-28 11:50:32,943 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Gen-AI-Lead/111235-en_US
+2026-11-28 11:50:36,655 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Gen-AI-Sr-Software-Engineer/221666-en_US
+2026-11-28 11:50:40,330 | INFO    |   Collected: Gen AI - Sr Software Engineer | Bengaluru, Karnataka
+2026-11-28 11:50:40,331 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Generative-AI-Engineer/187523-en_US
+2026-11-28 11:50:44,005 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Genesys-Cloud-CX-IVR/195210-en_US
+2026-11-28 11:50:47,696 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Google-Cloud-Admin/201530-en_US
+2026-11-28 11:50:51,297 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/INFRASTRUCTURE-Cloud-Computing-Architect-L4/218246-en_US
+2026-11-28 11:50:55,165 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Infrastructure-Engineer-%28MS-SQL%29/211542-en_US
+2026-11-28 11:50:58,876 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Java-backend-engineers-with-AI-skills/196367-en_US
+2026-11-28 11:51:02,645 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Junior-_NET-Software-Engineer-Channels/203309-en_US
+2026-11-28 11:51:06,224 | INFO    |   Collected: Junior .NET Software Engineer Channels | Mumbai, Maharashtra
+2026-11-28 11:51:06,225 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/LEAD-DATA-ANALYST-L1%28CONTRACT%29/209919-en_US
+2026-11-28 11:51:10,117 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/LEAD-DATA-ANALYST-L1/215958-en_US
+2026-11-28 11:51:13,716 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Lead-Analyst%2C-Real-Estate-Finance-Data-Management%2C-Analytics-&amp;-AI/139626-en_US
+2026-11-28 11:51:17,398 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Lead-Analyst-Real-Estate-Finance-Data-Management-&amp;-Analytics/157933-en_US
+2026-11-28 11:51:21,189 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Lead-Analyst/123472-en_US
+2026-11-28 11:51:24,768 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Lead-Data-Engineer/207875-en_US
+2026-11-28 11:51:28,445 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/MLOps-Engineer/200641-en_US
+2026-11-28 11:51:32,034 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Multi-Cloud-%28AWSAzureGCP%29-Architect-with-AI-Capabilities/215083-en_US
+2026-11-28 11:51:35,629 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215941-en_US
+2026-11-28 11:51:39,498 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215942-en_US
+2026-11-28 11:51:43,185 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215943-en_US
+2026-11-28 11:51:46,789 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PROBLEM-ANALYST-L1/215947-en_US
+2026-11-28 11:51:51,077 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PRODUCT-ENGINEER-L2/218690-en_US
+2026-11-28 11:51:54,667 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PRODUCT-ENGINEER-L2/218692-en_US
+2026-11-28 11:51:58,251 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PRODUCT-ENGINEER-L3/213082-en_US
+2026-11-28 11:52:01,831 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/PRODUCT-ENGINEER-L3/213083-en_US
+2026-11-28 11:52:05,412 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Physical-AI-Research-Lead/157621-en_US
+2026-11-28 11:52:08,996 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Practice-Manager-Data-&amp;-Insights/210300-en_US
+2026-11-28 11:52:12,694 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Principal-Engineering-Capability-Leader/187205-en_US
+2026-11-28 11:52:16,258 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Python-Full-Stack-Lead-Engineer/203318-en_US
+2026-11-28 11:52:19,951 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/SOFTWARE-ENGINEER-L3%28CONTRACT%29/133993-en_US
+2026-11-28 11:52:23,647 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/SOFTWARE-ENGINEER-L3/211890-en_US
+2026-11-28 11:52:27,234 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/SOFTWARE-ENGINEER-L3/213804-en_US
+2026-11-28 11:52:30,919 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/SOFTWARE-ENGINEER-L3/219305-en_US
+2026-11-28 11:52:34,606 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/SR-DEVOPS-ENGINEER/203604-en_US
+2026-11-28 11:52:38,189 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Salesforce-Marketing-Cloud-Next-Consultant-Developer/214892-en_US
+2026-11-28 11:52:41,870 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Analyst%2C-Real-Estate-Finance-Data-Management%2C-Analytics-&amp;-AI/153514-en_US
+2026-11-28 11:52:45,536 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Analyst-Real-Estate-Finance-Data-Management-&amp;-Analytics/178276-en_US
+2026-11-28 11:52:49,247 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Analyst/13696-en_US
+2026-11-28 11:52:52,828 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Analyst/217500-en_US
+2026-11-28 11:52:56,517 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Cloud-Network-&amp;-Connectivity-Lead/200662-en_US
+2026-11-28 11:53:00,202 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Cloud-Security-Engineer-%28CONTRACT%29/206622-en_US
+2026-11-28 11:53:03,810 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Senior-Gen-AI-Architect/117288-en_US
+2026-11-28 11:53:08,152 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Snowflake-Data-Engineer/206728-en_US
+2026-11-28 11:53:11,872 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Snowflake-Data-Engineer/214241-en_US
+2026-11-28 11:53:15,464 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Software-Development-Engineer-in-Test/199828-en_US
+2026-11-28 11:53:19,145 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/Splunk-Observability-Engineer-with-Immediate-joining/212432-en_US
+2026-11-28 11:53:22,841 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/TEST-ENGINEER-L3/207108-en_US
+2026-11-28 11:53:26,524 | INFO    | [Wipro] Opening: https://careers.wipro.com/job/wireless-%28Cisco-%2C-Aruba%2C-Meraki%29%2C-F5%28-LTMGTM%29%2C-Velo-cloud-Configuring/205143-en_US
+2026-11-28 11:53:30,145 | INFO    | [Wipro] new jobs scraped: 4
+2026-11-28 11:53:30,269 | ERROR   | [Zoho] FAILED: Browser.new_page: Target crashed 
+2026-11-28 11:53:30,270 | DEBUG   | Traceback for Zoho
+Traceback (most recent call last):
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 3009, in run_scrapers
+    _record(name, runner())
+                  ~~~~~~^^
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 2999, in <lambda>
+    runners.append(("Zoho", lambda: scrape_zoho(
+                                    ~~~~~~~~~~~^
+        browser, start_date, end_date, known_urls, role_patterns,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        save_all_roles, False)))  # undated jobs are never included
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 2371, in scrape_zoho
+    page = browser.new_page(user_agent=USER_AGENT)
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 1869, in new_page
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.new_page(
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<37 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\browser.py", line 396, in new_page
+    page = await context.new_page()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\browser_context.py", line 472, in new_page
+    return Page.from_((await self._channel.newPage(timeout=NO_TIMEOUT))["page"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.Error: Browser.new_page: Target crashed 
+2026-11-28 11:53:30,418 | ERROR   | [IBM] FAILED: BrowserContext.new_page: Target crashed 
+2026-11-28 11:53:30,418 | DEBUG   | Traceback for IBM
+Traceback (most recent call last):
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 3009, in run_scrapers
+    _record(name, runner())
+                  ~~~~~~^^
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 3003, in <lambda>
+    runners.append(("IBM", lambda: scrape_ibm(
+                                   ~~~~~~~~~~^
+        browser, start_date, end_date, known_urls, ibm_search_roles, ibm_patterns,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        save_all_roles, ibm_max_pages, ibm_page_size)))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\Documents\data analyst tasks\Project\comapny.py", line 2746, in scrape_ibm
+    page = context.new_page()
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 2752, in new_page
+    return mapping.from_impl(self._sync(self._impl_obj.new_page()))
+                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\browser_context.py", line 472, in new_page
+    return Page.from_((await self._channel.newPage(timeout=NO_TIMEOUT))["page"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: BrowserContext.new_page: Target crashed 
+2026-11-28 11:53:52,969 | INFO    | [Infosys] Reading: ALL | Page 1
+2026-11-28 11:53:53,163 | INFO    |   Records so far: 15 | Links so far: 0
+2026-11-28 11:54:20,693 | INFO    | [Infosys] Reading: Cloud Engineer | Page 1
+2026-11-28 11:54:20,964 | INFO    |   Records so far: 1953 | Links so far: 0
+2026-11-28 11:54:23,004 | INFO    | [Infosys] Records captured: 1968 | In window (India): 17 | Skipped: {'title': 26, 'known': 3, 'old': 937} | To inspect: 3
+2026-11-28 11:54:23,525 | INFO    | [Infosys] Checking: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256968
+2026-11-28 11:54:28,793 | WARNING |   [Infosys] Posting date missing or invalid: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256968
+2026-11-28 11:54:28,794 | INFO    | [Infosys] Checking: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256970
+2026-11-28 11:54:32,380 | WARNING |   [Infosys] Posting date missing or invalid: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256970
+2026-11-28 11:54:32,381 | INFO    | [Infosys] Checking: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256971
+2026-11-28 11:54:36,837 | WARNING |   [Infosys] Posting date missing or invalid: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-256971
+2026-11-28 11:54:37,262 | INFO    | [Infosys] new jobs scraped: 0
+2026-11-28 11:54:42,416 | INFO    | ----------------------------------------------------------------
+2026-11-28 11:54:42,416 | INFO    | New jobs this run   : 459
+2026-11-28 11:54:42,416 | INFO    | Total merged jobs   : 5054  {'Wipro': 36, 'Accenture': 5015, 'Infosys': 3}
+2026-11-28 11:54:42,416 | INFO    | Duplicates removed  : 4598
+2026-11-28 11:54:42,417 | INFO    | Dropped (no date)   : 0
+2026-11-28 11:54:42,417 | INFO    | Dropped (too old)   : 578
+2026-11-28 11:54:42,417 | INFO    | Dropped (non-India) : 0
+2026-11-28 11:54:42,417 | INFO    | Merged CSV          : C:\Users\acer\Documents\data analyst tasks\Project\output\csv\india_jobs_all.csv
+2026-11-28 11:54:42,417 | INFO    | SQLite database     : C:\Users\acer\Documents\data analyst tasks\Project\output\db\india_jobs_all.db
+2026-11-28 11:54:42,417 | INFO    | Per-company CSVs    : 3 file(s) in C:\Users\acer\Documents\data analyst tasks\Project\output\csv\by_company
+2026-11-28 11:54:42,418 | INFO    | Log file            : C:\Users\acer\Documents\data analyst tasks\Project\output\logs\india_jobs_20261128_113519.log
+2026-11-28 11:54:42,618 | INFO    |   Company                      Job_Title                   Location Posting_Date Experience_Required
+    Wipro            BUSINESS ANALYST L5 Mumbai Airoli, Maharashtra   2026-11-28          8-10 years
+    Wipro  Gen AI - Sr Software Engineer       Bengaluru, Karnataka   2026-11-28           3-5 years
+Accenture AI / ML Computational Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture AI / ML Computational Engineer          Pune, Maharashtra   2026-11-27          5-10 years
+Accenture AI / ML Computational Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27           2-5 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27           2-5 years
+Accenture               AI / ML Engineer     Coimbatore, Tamil Nadu   2026-11-27           2-5 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27           2-5 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27         10-12 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+Accenture               AI / ML Engineer        Mumbai, Maharashtra   2026-11-27           2-5 years
+Accenture               AI / ML Engineer       Bengaluru, Karnataka   2026-11-27          5-10 years
+2026-11-28 11:54:42,618 | INFO    | ... showing 20 of 459 new jobs
+2026-11-28 11:54:42,618 | INFO    | ----------------------------------------------------------------
